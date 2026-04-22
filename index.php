@@ -41,7 +41,7 @@ $course_colors = [
     'BSIT' => ['bg' => '#f3e8ff', 'text' => '#7c3aed', 'label' => 'IT'],
     'BSMB' => ['bg' => '#e0f2fe', 'text' => '#0284c7', 'label' => 'Business'],
     'BSTLE' => ['bg' => '#f0fdf4', 'text' => '#16a34a', 'label' => 'Education'],
-    'BSHE' => ['bg' => '#fef2f2', 'text' => '#dc2626', 'label' => 'Health']
+    'BSHE' => ['bg' => '#fef2f2', 'text' => '#df3434', 'label' => 'Health']
 ];
 ?>
 <!DOCTYPE html>
